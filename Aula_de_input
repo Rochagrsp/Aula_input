@@ -1,0 +1,173 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyNZZRLtWhsm1GBNn6YAowxw",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/Rochagrsp/Aula_input/blob/main/Aula_de_input\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "Aula de Input"
+      ],
+      "metadata": {
+        "id": "XIFkEX0FH7ed"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "nome=input('seu nome é:')\n",
+        "print('ola, tudo bem?',nome)\n",
+        "\n",
+        "\n",
+        "valor1=int(input(\"digite o seu valor:\"))\n",
+        "valor2=int(input(\"digite o seu valor:\"))\n",
+        "resultado= valor1+valor2\n",
+        "print(resultado)\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "5w90TySkKCfo",
+        "outputId": "288491d5-4723-46c2-ef09-f565a604df83"
+      },
+      "execution_count": 35,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "seu nome é:Gabriel\n",
+            "ola, tudo bem? Gabriel\n",
+            "digite o seu valor:10\n",
+            "digite o seu valor:10\n",
+            "20\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "atividade 01\n"
+      ],
+      "metadata": {
+        "id": "ZGPwce58MnEn"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "valor1=int(input(\"digite um valor\"))\n",
+        "valor2=int(input(\"digite um valor\"))\n",
+        "resultado=valor1+valor2\n",
+        "print(resultado)\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "qQZ3BHmtMpLH",
+        "outputId": "60581408-078f-4ded-a45a-6ebbcf930f6f"
+      },
+      "execution_count": 36,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "digite um valor10\n",
+            "digite um valor5\n",
+            "15\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "atividade 02"
+      ],
+      "metadata": {
+        "id": "zweYkuDFNRAF"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "valor1=int(input(\"digite um valor\"))\n",
+        "valor2=int(input(\"digite um valor\"))\n",
+        "resultado=valor1-valor2\n",
+        "print(resultado)\n",
+        "\n",
+        "#Atividade 03\n",
+        "\n",
+        "num1=float(input(\"digite um valor:\"))\n",
+        "num2=int(input(\"digite um valor:\"))\n",
+        "resultado=num1+num2\n",
+        "resultado2=num1-num2\n",
+        "resultado3=num1*num2\n",
+        "resultado4=num1/num2\n",
+        "print(\"soma:\",resultado)\n",
+        "print(\"subtração:\",resultado2)\n",
+        "print(\"multiplicação:\",resultado3)\n",
+        "print(\"divisão:\",resultado4)\n",
+        "\n",
+        "#Atividade 04\n",
+        "\n",
+        "nome=input(\"Digite seu nome:\")\n",
+        "print(\"Olá,\",nome,\"! Seja bem vindo!\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "tyd-ki5KNSvN",
+        "outputId": "c1ae3c3a-a4b9-42e0-a1b1-2614f15dcace"
+      },
+      "execution_count": 39,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "digite um valor10\n",
+            "digite um valor15\n",
+            "-5\n",
+            "digite um valor:10\n",
+            "digite um valor:8\n",
+            "soma: 18.0\n",
+            "subtração: 2.0\n",
+            "multiplicação: 80.0\n",
+            "divisão: 1.25\n",
+            "Digite seu nome:Gabriel\n",
+            "Olá, Gabriel ! Seja bem vindo!\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
